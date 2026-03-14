@@ -4,7 +4,7 @@ import axios from "axios";
 
 /* ================= CONFIG ================= */
 
-const WATCH_CHANNEL_ID = "1473351295250468894";
+const WATCH_CHANNEL_ID = "1456326124412862575";
 const WEBHOOK_URL = process.env.N8N_WEBHOOK_URL;
 const DISCORD_TOKEN = process.env.DISCORD_TOKEN;
 const DEBUG = process.env.DEBUG === "true";
